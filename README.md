@@ -11,13 +11,10 @@ the services as submodules, and ready-made HTTP requests for trying them.
 
 ## Set up
 
-`patient-service` is recorded as a submodule, but the repository has no `.gitmodules` file, so
-`git submodule update` can't fetch it. Clone it into place yourself:
-
 ```bash
-git clone https://github.com/AbiXnash/patient-management.git
-cd patient-management
-rm -rf patient-service && git clone https://github.com/AbiXnash/patient-service.git
+git clone --recurse-submodules https://github.com/AbiXnash/patient-management.git
 ```
+
+Already cloned? Run `git submodule update --init`.
 
 Then start the service (see its README) and run the requests in `api-requests/` from your editor.
